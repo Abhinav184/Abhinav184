@@ -15,10 +15,10 @@ I enjoy solving complex engineering problems, designing reliable systems, and tr
 - **Generative AI & Agentic Systems:** LLMs, RAG Pipelines, AI Agents, LangChain, LangGraph, Google ADK, Prompt Engineering
 - **AI Security & Guardrails:** Prompt Injection Protection, Content Filtering, Access Control, AI Safety, LLM Guardrails
 - **AI Observability & Evaluation:** Langfuse, LangSmith, LLM Tracing, Model Evaluation, Monitoring
-- **Vector Search & Databases:** Qdrant, Pinecone, OpenSearch, Embeddings, Semantic & Hybrid Search
-- **Backend Engineering:** Python, FastAPI, Flask, REST APIs, GraphQL
+- **Vector Search:** Qdrant, Pinecone, OpenSearch, Embeddings, Semantic & Hybrid Search
+- **Backend Engineering:** Python, FastAPI, REST APIs, GraphQL
 - **Cloud & DevOps:** AWS, Docker, Kubernetes, Terraform, GitHub Actions, CI/CD
-- **Databases & Data Engineering:** PostgreSQL, DynamoDB, SQL, Data Modeling
+- **Databases:** Neo4j, PostgreSQL, DynamoDB, MongoDB
 - **System Design:** Distributed Systems, Microservices, Event-Driven Architecture, Serverless Systems, Scalable Backend Design
 
 ---
