@@ -51,11 +51,10 @@ I enjoy solving complex engineering problems, designing reliable systems, and tr
 
 ### What I'm Building & Exploring
 
-- **Enterprise RAG Systems:** Building knowledge assistants with document ingestion, retrieval, contextual understanding, and grounded responses.
-- **GraphRAG & Knowledge Graphs:** Exploring graph-based retrieval and relationship-aware reasoning.
-- **Agentic AI Systems:** Developing multi-agent workflows, tool integrations, agent orchestration, and memory management.
-- **AI Engineering & Security:** Exploring LLM evaluation, observability, guardrails, and secure AI application development.
-- **Cloud-Native Backend Systems:** Designing scalable, resilient, and maintainable Python applications.
+- **Enterprise Gradet RAG Systems**
+- **Agentic AI Systems, Developing multi-agent workflows, tool integrations, agent orchestration, and memory management**
+- **AI Engineering & Security, LLM evaluation, observability, guardrails, and secure AI application development**
+- **Designing cloud-native scalable, resilient, and maintainable backend systems**
 
 ---
 
@@ -63,7 +62,7 @@ I enjoy solving complex engineering problems, designing reliable systems, and tr
 
 I believe in learning by building. My repositories showcase hands-on implementations, architectural decisions, and practical explorations across backend engineering and Generative AI.
 
-Explore my repositories to see what I'm building.
+Explore my pinned repositories to see what I'm building.
 
 ---
 
